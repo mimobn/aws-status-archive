@@ -22260,17 +22260,6 @@
     "short_name": "AWS DMS"
   },
   {
-    "event_type_code": "AWS_DEEPRACER_OPERATIONAL_ISSUE",
-    "launch_date": 1565222400,
-    "locale": [
-      "NA"
-    ],
-    "region_id": "us-east-1",
-    "region_name": "N. Virginia",
-    "service": "deepracer-us-east-1",
-    "service_name": "AWS DeepRacer"
-  },
-  {
     "event_type_code": "AWS_DEVOPS_AGENT_OPERATIONAL_ISSUE",
     "launch_date": 1790208000,
     "locale": [
