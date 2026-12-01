@@ -1546,6 +1546,105 @@
     "service_name": "AWS Amplify Admin"
   },
   {
+    "event_type_code": "AWS_AMPLIFYGEN3_OPERATIONAL_ISSUE",
+    "launch_date": 1795996800,
+    "locale": [
+      "AP"
+    ],
+    "region_id": "ap-northeast-1",
+    "region_name": "Tokyo",
+    "service": "amplifygen3-ap-northeast-1",
+    "service_name": "AWS Amplify Gen 3"
+  },
+  {
+    "event_type_code": "AWS_AMPLIFYGEN3_OPERATIONAL_ISSUE",
+    "launch_date": 1795996800,
+    "locale": [
+      "AP"
+    ],
+    "region_id": "ap-south-1",
+    "region_name": "Mumbai",
+    "service": "amplifygen3-ap-south-1",
+    "service_name": "AWS Amplify Gen 3"
+  },
+  {
+    "event_type_code": "AWS_AMPLIFYGEN3_OPERATIONAL_ISSUE",
+    "launch_date": 1795996800,
+    "locale": [
+      "AP"
+    ],
+    "region_id": "ap-southeast-2",
+    "region_name": "Sydney",
+    "service": "amplifygen3-ap-southeast-2",
+    "service_name": "AWS Amplify Gen 3"
+  },
+  {
+    "event_type_code": "AWS_AMPLIFYGEN3_OPERATIONAL_ISSUE",
+    "launch_date": 1795996800,
+    "locale": [
+      "EU"
+    ],
+    "region_id": "eu-north-1",
+    "region_name": "Stockholm",
+    "service": "amplifygen3-eu-north-1",
+    "service_name": "AWS Amplify Gen 3"
+  },
+  {
+    "event_type_code": "AWS_AMPLIFYGEN3_OPERATIONAL_ISSUE",
+    "launch_date": 1795996800,
+    "locale": [
+      "EU"
+    ],
+    "region_id": "eu-west-1",
+    "region_name": "Ireland",
+    "service": "amplifygen3-eu-west-1",
+    "service_name": "AWS Amplify Gen 3"
+  },
+  {
+    "event_type_code": "AWS_AMPLIFYGEN3_OPERATIONAL_ISSUE",
+    "launch_date": 1795996800,
+    "locale": [
+      "EU"
+    ],
+    "region_id": "eu-west-2",
+    "region_name": "London",
+    "service": "amplifygen3-eu-west-2",
+    "service_name": "AWS Amplify Gen 3"
+  },
+  {
+    "event_type_code": "AWS_AMPLIFYGEN3_OPERATIONAL_ISSUE",
+    "launch_date": 1795996800,
+    "locale": [
+      "NA"
+    ],
+    "region_id": "us-east-1",
+    "region_name": "N. Virginia",
+    "service": "amplifygen3-us-east-1",
+    "service_name": "AWS Amplify Gen 3"
+  },
+  {
+    "event_type_code": "AWS_AMPLIFYGEN3_OPERATIONAL_ISSUE",
+    "launch_date": 1795996800,
+    "locale": [
+      "NA"
+    ],
+    "region_id": "us-east-2",
+    "region_name": "Ohio",
+    "service": "amplifygen3-us-east-2",
+    "service_name": "AWS Amplify Gen 3"
+  },
+  {
+    "event_type_code": "AWS_AMPLIFYGEN3_OPERATIONAL_ISSUE",
+    "launch_date": 1795996800,
+    "locale": [
+      "NA"
+    ],
+    "region_id": "us-west-2",
+    "region_name": "Oregon",
+    "service": "amplifygen3-us-west-2",
+    "service_name": "AWS Amplify Gen 3"
+  },
+  {
     "event_type_code": "AWS_APIGATEWAY_OPERATIONAL_ISSUE",
     "launch_date": 1587427200,
     "locale": [
@@ -3273,6 +3372,17 @@
     "service_name": "AWS App Mesh"
   },
   {
+    "event_type_code": "AWS_APP_MONETIZATION_OPERATIONAL_ISSUE",
+    "launch_date": 1795996800,
+    "locale": [
+      "NA"
+    ],
+    "region_id": "us-east-2",
+    "region_name": "Ohio",
+    "service": "appmonetization-us-east-2",
+    "service_name": "AWS App Monetization"
+  },
+  {
     "event_type_code": "AWS_APPRUNNER_OPERATIONAL_ISSUE",
     "launch_date": 1622073600,
     "locale": [
@@ -4448,6 +4558,61 @@
     "region_name": "Oregon",
     "service": "aps-us-west-2",
     "service_name": "Amazon Managed Service for Prometheus"
+  },
+  {
+    "event_type_code": "AWS_ASSURANCE_OPERATIONAL_ISSUE",
+    "launch_date": 1796083200,
+    "locale": [
+      "AP"
+    ],
+    "region_id": "ap-northeast-1",
+    "region_name": "Tokyo",
+    "service": "assurance-ap-northeast-1",
+    "service_name": "AWS Assurance "
+  },
+  {
+    "event_type_code": "AWS_ASSURANCE_OPERATIONAL_ISSUE",
+    "launch_date": 1796083200,
+    "locale": [
+      "AP"
+    ],
+    "region_id": "ap-southeast-2",
+    "region_name": "Sydney",
+    "service": "assurance-ap-southeast-2",
+    "service_name": "AWS Assurance "
+  },
+  {
+    "event_type_code": "AWS_ASSURANCE_OPERATIONAL_ISSUE",
+    "launch_date": 1796083200,
+    "locale": [
+      "EU"
+    ],
+    "region_id": "eu-west-1",
+    "region_name": "Ireland",
+    "service": "assurance-eu-west-1",
+    "service_name": "AWS Assurance "
+  },
+  {
+    "event_type_code": "AWS_ASSURANCE_OPERATIONAL_ISSUE",
+    "launch_date": 1796083200,
+    "locale": [
+      "NA"
+    ],
+    "region_id": "us-east-1",
+    "region_name": "N. Virginia",
+    "service": "assurance-us-east-1",
+    "service_name": "AWS Assurance "
+  },
+  {
+    "event_type_code": "AWS_ASSURANCE_OPERATIONAL_ISSUE",
+    "launch_date": 1796083200,
+    "locale": [
+      "NA"
+    ],
+    "region_id": "us-west-2",
+    "region_name": "Oregon",
+    "service": "assurance-us-west-2",
+    "service_name": "AWS Assurance "
   },
   {
     "event_type_code": "AWS_ATHENA_OPERATIONAL_ISSUE",
@@ -16179,6 +16344,39 @@
     "region_name": "Oregon",
     "service": "consolemobileapp-us-west-2",
     "service_name": "AWS Console Mobile App"
+  },
+  {
+    "event_type_code": "AWS_CONTEXT_OPERATIONAL_ISSUE",
+    "launch_date": 1796083200,
+    "locale": [
+      "EU"
+    ],
+    "region_id": "eu-west-1",
+    "region_name": "Ireland",
+    "service": "context-eu-west-1",
+    "service_name": "AWS Context"
+  },
+  {
+    "event_type_code": "AWS_CONTEXT_OPERATIONAL_ISSUE",
+    "launch_date": 1796083200,
+    "locale": [
+      "NA"
+    ],
+    "region_id": "us-east-1",
+    "region_name": "N. Virginia",
+    "service": "context-us-east-1",
+    "service_name": "AWS Context"
+  },
+  {
+    "event_type_code": "AWS_CONTEXT_OPERATIONAL_ISSUE",
+    "launch_date": 1796083200,
+    "locale": [
+      "NA"
+    ],
+    "region_id": "us-west-2",
+    "region_name": "Oregon",
+    "service": "context-us-west-2",
+    "service_name": "AWS Context"
   },
   {
     "event_type_code": "AWS_CONTROLCATALOG_OPERATIONAL_ISSUE",
