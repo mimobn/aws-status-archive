@@ -409,6 +409,18 @@
   },
   {
     "event_type_code": "AWS_ACMPRIVATECA_OPERATIONAL_ISSUE",
+    "launch_date": 1796860800,
+    "locale": [
+      "SA"
+    ],
+    "region_id": "sa-west-1",
+    "region_name": "Chile",
+    "service": "acm-pca-sa-west-1",
+    "service_name": "AWS Private Certificate Authority",
+    "short_name": "AWS Private CA"
+  },
+  {
+    "event_type_code": "AWS_ACMPRIVATECA_OPERATIONAL_ISSUE",
     "launch_date": 1670544000,
     "locale": [
       "NA"
@@ -1976,6 +1988,17 @@
   },
   {
     "event_type_code": "AWS_APIGATEWAY_OPERATIONAL_ISSUE",
+    "launch_date": 1796860800,
+    "locale": [
+      "SA"
+    ],
+    "region_id": "sa-west-1",
+    "region_name": "Chile",
+    "service": "apigateway-sa-west-1",
+    "service_name": "Amazon API Gateway"
+  },
+  {
+    "event_type_code": "AWS_APIGATEWAY_OPERATIONAL_ISSUE",
     "launch_date": 1436486400,
     "locale": [
       "NA"
@@ -2401,6 +2424,17 @@
     "region_id": "sa-east-1",
     "region_name": "Sao Paulo",
     "service": "appconfig-sa-east-1",
+    "service_name": "AWS AppConfig"
+  },
+  {
+    "event_type_code": "AWS_APPCONFIG_OPERATIONAL_ISSUE",
+    "launch_date": 1796860800,
+    "locale": [
+      "SA"
+    ],
+    "region_id": "sa-west-1",
+    "region_name": "Chile",
+    "service": "appconfig-sa-west-1",
     "service_name": "AWS AppConfig"
   },
   {
@@ -5606,6 +5640,17 @@
   },
   {
     "event_type_code": "AWS_AUTOSCALING_OPERATIONAL_ISSUE",
+    "launch_date": 1796860800,
+    "locale": [
+      "SA"
+    ],
+    "region_id": "sa-west-1",
+    "region_name": "Chile",
+    "service": "autoscaling-sa-west-1",
+    "service_name": "Auto Scaling"
+  },
+  {
+    "event_type_code": "AWS_AUTOSCALING_OPERATIONAL_ISSUE",
     "launch_date": 1414022400,
     "locale": [
       "NA"
@@ -7978,6 +8023,17 @@
   },
   {
     "event_type_code": "AWS_BATCH_OPERATIONAL_ISSUE",
+    "launch_date": 1796860800,
+    "locale": [
+      "SA"
+    ],
+    "region_id": "sa-west-1",
+    "region_name": "Chile",
+    "service": "batch-sa-west-1",
+    "service_name": "AWS Batch"
+  },
+  {
+    "event_type_code": "AWS_BATCH_OPERATIONAL_ISSUE",
     "launch_date": 1484784000,
     "locale": [
       "NA"
@@ -9287,6 +9343,17 @@
     "region_id": "sa-east-1",
     "region_name": "Sao Paulo",
     "service": "certificatemanager-sa-east-1",
+    "service_name": "AWS Certificate Manager"
+  },
+  {
+    "event_type_code": "AWS_ACM_OPERATIONAL_ISSUE",
+    "launch_date": 1796860800,
+    "locale": [
+      "SA"
+    ],
+    "region_id": "sa-west-1",
+    "region_name": "Chile",
+    "service": "certificatemanager-sa-west-1",
     "service_name": "AWS Certificate Manager"
   },
   {
@@ -10608,6 +10675,17 @@
   },
   {
     "event_type_code": "AWS_CLOUDFORMATION_OPERATIONAL_ISSUE",
+    "launch_date": 1796860800,
+    "locale": [
+      "SA"
+    ],
+    "region_id": "sa-west-1",
+    "region_name": "Chile",
+    "service": "cloudformation-sa-west-1",
+    "service_name": "AWS CloudFormation"
+  },
+  {
+    "event_type_code": "AWS_CLOUDFORMATION_OPERATIONAL_ISSUE",
     "launch_date": 1208044800,
     "locale": [
       "NA"
@@ -11866,6 +11944,17 @@
   },
   {
     "event_type_code": "AWS_CLOUDTRAIL_OPERATIONAL_ISSUE",
+    "launch_date": 1796860800,
+    "locale": [
+      "SA"
+    ],
+    "region_id": "sa-west-1",
+    "region_name": "Chile",
+    "service": "cloudtrail-sa-west-1",
+    "service_name": "AWS CloudTrail"
+  },
+  {
+    "event_type_code": "AWS_CLOUDTRAIL_OPERATIONAL_ISSUE",
     "launch_date": 1424304000,
     "locale": [
       "NA"
@@ -12295,6 +12384,17 @@
     "region_id": "sa-east-1",
     "region_name": "Sao Paulo",
     "service": "cloudwatch-sa-east-1",
+    "service_name": "Amazon CloudWatch"
+  },
+  {
+    "event_type_code": "AWS_CLOUDWATCH_OPERATIONAL_ISSUE",
+    "launch_date": 1796860800,
+    "locale": [
+      "SA"
+    ],
+    "region_id": "sa-west-1",
+    "region_name": "Chile",
+    "service": "cloudwatch-sa-west-1",
     "service_name": "Amazon CloudWatch"
   },
   {
@@ -15841,6 +15941,17 @@
   },
   {
     "event_type_code": "AWS_CONFIG_OPERATIONAL_ISSUE",
+    "launch_date": 1796860800,
+    "locale": [
+      "SA"
+    ],
+    "region_id": "sa-west-1",
+    "region_name": "Chile",
+    "service": "config-sa-west-1",
+    "service_name": "AWS Config"
+  },
+  {
+    "event_type_code": "AWS_CONFIG_OPERATIONAL_ISSUE",
     "launch_date": 1426723200,
     "locale": [
       "NA"
@@ -17678,6 +17789,17 @@
   },
   {
     "event_type_code": "AWS_DATASYNC_OPERATIONAL_ISSUE",
+    "launch_date": 1796860800,
+    "locale": [
+      "SA"
+    ],
+    "region_id": "sa-west-1",
+    "region_name": "Chile",
+    "service": "datasync-sa-west-1",
+    "service_name": "AWS DataSync"
+  },
+  {
+    "event_type_code": "AWS_DATASYNC_OPERATIONAL_ISSUE",
     "launch_date": 1543190400,
     "locale": [
       "NA"
@@ -19042,6 +19164,17 @@
   },
   {
     "event_type_code": "AWS_DIRECTCONNECT_OPERATIONAL_ISSUE",
+    "launch_date": 1796860800,
+    "locale": [
+      "SA"
+    ],
+    "region_id": "sa-west-1",
+    "region_name": "Chile",
+    "service": "directconnect-sa-west-1",
+    "service_name": "AWS Direct Connect"
+  },
+  {
+    "event_type_code": "AWS_DIRECTCONNECT_OPERATIONAL_ISSUE",
     "launch_date": 1208044800,
     "locale": [
       "NA"
@@ -20255,6 +20388,18 @@
     "region_id": "sa-east-1",
     "region_name": "Sao Paulo",
     "service": "dms-sa-east-1",
+    "service_name": "AWS Database Migration Service",
+    "short_name": "AWS DMS"
+  },
+  {
+    "event_type_code": "AWS_DMS_OPERATIONAL_ISSUE",
+    "launch_date": 1796860800,
+    "locale": [
+      "SA"
+    ],
+    "region_id": "sa-west-1",
+    "region_name": "Chile",
+    "service": "dms-sa-west-1",
     "service_name": "AWS Database Migration Service",
     "short_name": "AWS DMS"
   },
@@ -21672,6 +21817,17 @@
   },
   {
     "event_type_code": "AWS_DYNAMODB_OPERATIONAL_ISSUE",
+    "launch_date": 1796860800,
+    "locale": [
+      "SA"
+    ],
+    "region_id": "sa-west-1",
+    "region_name": "Chile",
+    "service": "dynamodb-sa-west-1",
+    "service_name": "Amazon DynamoDB"
+  },
+  {
+    "event_type_code": "AWS_DYNAMODB_OPERATIONAL_ISSUE",
     "launch_date": 1208044800,
     "locale": [
       "NA"
@@ -22093,6 +22249,18 @@
     "region_id": "sa-east-1",
     "region_name": "Sao Paulo",
     "service": "ec2-sa-east-1",
+    "service_name": "Amazon Elastic Compute Cloud",
+    "short_name": "EC2"
+  },
+  {
+    "event_type_code": "AWS_EC2_OPERATIONAL_ISSUE",
+    "launch_date": 1796860800,
+    "locale": [
+      "SA"
+    ],
+    "region_id": "sa-west-1",
+    "region_name": "Chile",
+    "service": "ec2-sa-west-1",
     "service_name": "Amazon Elastic Compute Cloud",
     "short_name": "EC2"
   },
@@ -22896,6 +23064,17 @@
   },
   {
     "event_type_code": "AWS_SSM_OPERATIONAL_ISSUE",
+    "launch_date": 1796860800,
+    "locale": [
+      "SA"
+    ],
+    "region_id": "sa-west-1",
+    "region_name": "Chile",
+    "service": "ec2systemsmanager-sa-west-1",
+    "service_name": "AWS Systems Manager"
+  },
+  {
+    "event_type_code": "AWS_SSM_OPERATIONAL_ISSUE",
     "launch_date": 1492646400,
     "locale": [
       "NA"
@@ -23317,6 +23496,18 @@
     "region_id": "sa-east-1",
     "region_name": "Sao Paulo",
     "service": "ecr-sa-east-1",
+    "service_name": "Amazon Elastic Container Registry",
+    "short_name": "Amazon ECR"
+  },
+  {
+    "event_type_code": "AWS_ECR_OPERATIONAL_ISSUE",
+    "launch_date": 1796860800,
+    "locale": [
+      "SA"
+    ],
+    "region_id": "sa-west-1",
+    "region_name": "Chile",
+    "service": "ecr-sa-west-1",
     "service_name": "Amazon Elastic Container Registry",
     "short_name": "Amazon ECR"
   },
@@ -23754,6 +23945,18 @@
   },
   {
     "event_type_code": "AWS_ECS_OPERATIONAL_ISSUE",
+    "launch_date": 1796860800,
+    "locale": [
+      "SA"
+    ],
+    "region_id": "sa-west-1",
+    "region_name": "Chile",
+    "service": "ecs-sa-west-1",
+    "service_name": "Amazon Elastic Container Service",
+    "short_name": "Amazon ECS"
+  },
+  {
+    "event_type_code": "AWS_ECS_OPERATIONAL_ISSUE",
     "launch_date": 1427932800,
     "locale": [
       "NA"
@@ -24156,6 +24359,17 @@
   },
   {
     "event_type_code": "AWS_EKS_OPERATIONAL_ISSUE",
+    "launch_date": 1796860800,
+    "locale": [
+      "SA"
+    ],
+    "region_id": "sa-west-1",
+    "region_name": "Chile",
+    "service": "eks-sa-west-1",
+    "service_name": "Amazon Elastic Kubernetes Service"
+  },
+  {
+    "event_type_code": "AWS_EKS_OPERATIONAL_ISSUE",
     "launch_date": 1533168000,
     "locale": [
       "NA"
@@ -24548,6 +24762,17 @@
     "region_id": "sa-east-1",
     "region_name": "Sao Paulo",
     "service": "elasticache-sa-east-1",
+    "service_name": "Amazon ElastiCache"
+  },
+  {
+    "event_type_code": "AWS_ELASTICACHE_OPERATIONAL_ISSUE",
+    "launch_date": 1796860800,
+    "locale": [
+      "SA"
+    ],
+    "region_id": "sa-west-1",
+    "region_name": "Chile",
+    "service": "elasticache-sa-west-1",
     "service_name": "Amazon ElastiCache"
   },
   {
@@ -25718,6 +25943,17 @@
   },
   {
     "event_type_code": "AWS_ES_OPERATIONAL_ISSUE",
+    "launch_date": 1796860800,
+    "locale": [
+      "SA"
+    ],
+    "region_id": "sa-west-1",
+    "region_name": "Chile",
+    "service": "elasticsearch-sa-west-1",
+    "service_name": "Amazon OpenSearch Service"
+  },
+  {
+    "event_type_code": "AWS_ES_OPERATIONAL_ISSUE",
     "launch_date": 1444608000,
     "locale": [
       "NA"
@@ -26139,6 +26375,18 @@
     "region_id": "sa-east-1",
     "region_name": "Sao Paulo",
     "service": "elb-sa-east-1",
+    "service_name": "Amazon Elastic Load Balancing",
+    "short_name": "ELB"
+  },
+  {
+    "event_type_code": "AWS_ELASTICLOADBALANCING_OPERATIONAL_ISSUE",
+    "launch_date": 1796860800,
+    "locale": [
+      "SA"
+    ],
+    "region_id": "sa-west-1",
+    "region_name": "Chile",
+    "service": "elb-sa-west-1",
     "service_name": "Amazon Elastic Load Balancing",
     "short_name": "ELB"
   },
@@ -26835,6 +27083,18 @@
     "region_id": "sa-east-1",
     "region_name": "Sao Paulo",
     "service": "emr-sa-east-1",
+    "service_name": "Amazon Elastic MapReduce",
+    "short_name": "EMR"
+  },
+  {
+    "event_type_code": "AWS_ELASTICMAPREDUCE_OPERATIONAL_ISSUE",
+    "launch_date": 1796860800,
+    "locale": [
+      "SA"
+    ],
+    "region_id": "sa-west-1",
+    "region_name": "Chile",
+    "service": "emr-sa-west-1",
     "service_name": "Amazon Elastic MapReduce",
     "short_name": "EMR"
   },
@@ -28133,6 +28393,17 @@
   },
   {
     "event_type_code": "AWS_EVENTS_OPERATIONAL_ISSUE",
+    "launch_date": 1796860800,
+    "locale": [
+      "SA"
+    ],
+    "region_id": "sa-west-1",
+    "region_name": "Chile",
+    "service": "events-sa-west-1",
+    "service_name": "Amazon EventBridge"
+  },
+  {
+    "event_type_code": "AWS_EVENTS_OPERATIONAL_ISSUE",
     "launch_date": 1562889600,
     "locale": [
       "NA"
@@ -28910,6 +29181,17 @@
     "region_id": "sa-east-1",
     "region_name": "Sao Paulo",
     "service": "fargate-sa-east-1",
+    "service_name": "AWS Fargate"
+  },
+  {
+    "event_type_code": "AWS_FARGATE_OPERATIONAL_ISSUE",
+    "launch_date": 1796860800,
+    "locale": [
+      "SA"
+    ],
+    "region_id": "sa-west-1",
+    "region_name": "Chile",
+    "service": "fargate-sa-west-1",
     "service_name": "AWS Fargate"
   },
   {
@@ -34025,6 +34307,17 @@
   },
   {
     "event_type_code": "AWS_IMAGEBUILDER_OPERATIONAL_ISSUE",
+    "launch_date": 1796860800,
+    "locale": [
+      "SA"
+    ],
+    "region_id": "sa-west-1",
+    "region_name": "Chile",
+    "service": "imagebuilder-sa-west-1",
+    "service_name": "EC2 Image Builder"
+  },
+  {
+    "event_type_code": "AWS_IMAGEBUILDER_OPERATIONAL_ISSUE",
     "launch_date": 1575244800,
     "locale": [
       "NA"
@@ -37475,6 +37768,17 @@
   },
   {
     "event_type_code": "AWS_KINESIS_OPERATIONAL_ISSUE",
+    "launch_date": 1796860800,
+    "locale": [
+      "SA"
+    ],
+    "region_id": "sa-west-1",
+    "region_name": "Chile",
+    "service": "kinesis-sa-west-1",
+    "service_name": "Amazon Kinesis Data Streams"
+  },
+  {
+    "event_type_code": "AWS_KINESIS_OPERATIONAL_ISSUE",
     "launch_date": 1208044800,
     "locale": [
       "NA"
@@ -38520,6 +38824,17 @@
   },
   {
     "event_type_code": "AWS_KMS_OPERATIONAL_ISSUE",
+    "launch_date": 1796860800,
+    "locale": [
+      "SA"
+    ],
+    "region_id": "sa-west-1",
+    "region_name": "Chile",
+    "service": "kms-sa-west-1",
+    "service_name": "AWS Key Management Service"
+  },
+  {
+    "event_type_code": "AWS_KMS_OPERATIONAL_ISSUE",
     "launch_date": 1415923200,
     "locale": [
       "NA"
@@ -39308,6 +39623,17 @@
     "region_id": "sa-east-1",
     "region_name": "Sao Paulo",
     "service": "lambda-sa-east-1",
+    "service_name": "AWS Lambda"
+  },
+  {
+    "event_type_code": "AWS_LAMBDA_OPERATIONAL_ISSUE",
+    "launch_date": 1796860800,
+    "locale": [
+      "SA"
+    ],
+    "region_id": "sa-west-1",
+    "region_name": "Chile",
+    "service": "lambda-sa-west-1",
     "service_name": "AWS Lambda"
   },
   {
@@ -43015,6 +43341,17 @@
     "region_id": "sa-east-1",
     "region_name": "Sao Paulo",
     "service": "multipleservices-sa-east-1",
+    "service_name": "Multiple services"
+  },
+  {
+    "event_type_code": "AWS_MULTIPLE_SERVICES_OPERATIONAL_ISSUE",
+    "launch_date": 1796860800,
+    "locale": [
+      "SA"
+    ],
+    "region_id": "sa-west-1",
+    "region_name": "Chile",
+    "service": "multipleservices-sa-west-1",
     "service_name": "Multiple services"
   },
   {
@@ -47882,6 +48219,17 @@
   },
   {
     "event_type_code": "AWS_RAM_OPERATIONAL_ISSUE",
+    "launch_date": 1796860800,
+    "locale": [
+      "SA"
+    ],
+    "region_id": "sa-west-1",
+    "region_name": "Chile",
+    "service": "ram-sa-west-1",
+    "service_name": "AWS Resource Access Manager"
+  },
+  {
+    "event_type_code": "AWS_RAM_OPERATIONAL_ISSUE",
     "launch_date": 1543276800,
     "locale": [
       "NA"
@@ -48303,6 +48651,18 @@
     "region_id": "sa-east-1",
     "region_name": "Sao Paulo",
     "service": "rds-sa-east-1",
+    "service_name": "Amazon Relational Database Service",
+    "short_name": "RDS"
+  },
+  {
+    "event_type_code": "AWS_RDS_OPERATIONAL_ISSUE",
+    "launch_date": 1796860800,
+    "locale": [
+      "SA"
+    ],
+    "region_id": "sa-west-1",
+    "region_name": "Chile",
+    "service": "rds-sa-west-1",
     "service_name": "Amazon Relational Database Service",
     "short_name": "RDS"
   },
@@ -48926,6 +49286,17 @@
     "region_id": "sa-east-1",
     "region_name": "Sao Paulo",
     "service": "redshift-sa-east-1",
+    "service_name": "Amazon Redshift"
+  },
+  {
+    "event_type_code": "AWS_REDSHIFT_OPERATIONAL_ISSUE",
+    "launch_date": 1796860800,
+    "locale": [
+      "SA"
+    ],
+    "region_id": "sa-west-1",
+    "region_name": "Chile",
+    "service": "redshift-sa-west-1",
     "service_name": "Amazon Redshift"
   },
   {
@@ -51167,6 +51538,17 @@
   },
   {
     "event_type_code": "AWS_ROUTE53PRIVATEDNS_OPERATIONAL_ISSUE",
+    "launch_date": 1796860800,
+    "locale": [
+      "SA"
+    ],
+    "region_id": "sa-west-1",
+    "region_name": "Chile",
+    "service": "route53privatedns-sa-west-1",
+    "service_name": "Amazon Route 53 Private DNS"
+  },
+  {
+    "event_type_code": "AWS_ROUTE53PRIVATEDNS_OPERATIONAL_ISSUE",
     "launch_date": 1421193600,
     "locale": [
       "NA"
@@ -51559,6 +51941,17 @@
     "region_id": "sa-east-1",
     "region_name": "Sao Paulo",
     "service": "route53resolver-sa-east-1",
+    "service_name": "Amazon Route 53 Resolver"
+  },
+  {
+    "event_type_code": "AWS_ROUTE53RESOLVER_OPERATIONAL_ISSUE",
+    "launch_date": 1796860800,
+    "locale": [
+      "SA"
+    ],
+    "region_id": "sa-west-1",
+    "region_name": "Chile",
+    "service": "route53resolver-sa-west-1",
     "service_name": "Amazon Route 53 Resolver"
   },
   {
@@ -52424,6 +52817,18 @@
     "region_id": "sa-east-1",
     "region_name": "Sao Paulo",
     "service": "s3-sa-east-1",
+    "service_name": "Amazon Simple Storage Service",
+    "short_name": "S3"
+  },
+  {
+    "event_type_code": "AWS_S3_OPERATIONAL_ISSUE",
+    "launch_date": 1796860800,
+    "locale": [
+      "SA"
+    ],
+    "region_id": "sa-west-1",
+    "region_name": "Chile",
+    "service": "s3-sa-west-1",
     "service_name": "Amazon Simple Storage Service",
     "short_name": "S3"
   },
@@ -54144,6 +54549,17 @@
     "region_id": "sa-east-1",
     "region_name": "Sao Paulo",
     "service": "secretsmanager-sa-east-1",
+    "service_name": "AWS Secrets Manager"
+  },
+  {
+    "event_type_code": "AWS_SECRETSMANAGER_OPERATIONAL_ISSUE",
+    "launch_date": 1796860800,
+    "locale": [
+      "SA"
+    ],
+    "region_id": "sa-west-1",
+    "region_name": "Chile",
+    "service": "secretsmanager-sa-west-1",
     "service_name": "AWS Secrets Manager"
   },
   {
@@ -56128,6 +56544,17 @@
   },
   {
     "event_type_code": "AWS_SERVICEDISCOVERY_OPERATIONAL_ISSUE",
+    "launch_date": 1796860800,
+    "locale": [
+      "SA"
+    ],
+    "region_id": "sa-west-1",
+    "region_name": "Chile",
+    "service": "servicediscovery-sa-west-1",
+    "service_name": "AWS Cloud Map"
+  },
+  {
+    "event_type_code": "AWS_SERVICEDISCOVERY_OPERATIONAL_ISSUE",
     "launch_date": 1543276800,
     "locale": [
       "NA"
@@ -56520,6 +56947,17 @@
     "region_id": "sa-east-1",
     "region_name": "Sao Paulo",
     "service": "servicequotas-sa-east-1",
+    "service_name": "AWS Service Quotas"
+  },
+  {
+    "event_type_code": "AWS_SERVICEQUOTAS_OPERATIONAL_ISSUE",
+    "launch_date": 1796860800,
+    "locale": [
+      "SA"
+    ],
+    "region_id": "sa-west-1",
+    "region_name": "Chile",
+    "service": "servicequotas-sa-west-1",
     "service_name": "AWS Service Quotas"
   },
   {
@@ -57305,6 +57743,17 @@
   },
   {
     "event_type_code": "AWS_SIGNIN_OPERATIONAL_ISSUE",
+    "launch_date": 1796860800,
+    "locale": [
+      "SA"
+    ],
+    "region_id": "sa-west-1",
+    "region_name": "Chile",
+    "service": "signin-sa-west-1",
+    "service_name": "AWS Sign-In"
+  },
+  {
+    "event_type_code": "AWS_SIGNIN_OPERATIONAL_ISSUE",
     "launch_date": 1617840000,
     "locale": [
       "NA"
@@ -57945,6 +58394,18 @@
   },
   {
     "event_type_code": "AWS_SNS_OPERATIONAL_ISSUE",
+    "launch_date": 1796860800,
+    "locale": [
+      "SA"
+    ],
+    "region_id": "sa-west-1",
+    "region_name": "Chile",
+    "service": "sns-sa-west-1",
+    "service_name": "Amazon Simple Notification Service",
+    "short_name": "SNS"
+  },
+  {
+    "event_type_code": "AWS_SNS_OPERATIONAL_ISSUE",
     "launch_date": 1208044800,
     "locale": [
       "NA"
@@ -58388,6 +58849,18 @@
     "region_id": "sa-east-1",
     "region_name": "Sao Paulo",
     "service": "sqs-sa-east-1",
+    "service_name": "Amazon Simple Queue Service",
+    "short_name": "SQS"
+  },
+  {
+    "event_type_code": "AWS_SQS_OPERATIONAL_ISSUE",
+    "launch_date": 1796860800,
+    "locale": [
+      "SA"
+    ],
+    "region_id": "sa-west-1",
+    "region_name": "Chile",
+    "service": "sqs-sa-west-1",
     "service_name": "Amazon Simple Queue Service",
     "short_name": "SQS"
   },
@@ -59099,6 +59572,17 @@
     "region_id": "sa-east-1",
     "region_name": "Sao Paulo",
     "service": "state-sa-east-1",
+    "service_name": "AWS Step Functions"
+  },
+  {
+    "event_type_code": "AWS_STATES_OPERATIONAL_ISSUE",
+    "launch_date": 1796860800,
+    "locale": [
+      "SA"
+    ],
+    "region_id": "sa-west-1",
+    "region_name": "Chile",
+    "service": "state-sa-west-1",
     "service_name": "AWS Step Functions"
   },
   {
@@ -60430,6 +60914,18 @@
     "region_id": "sa-east-1",
     "region_name": "Sao Paulo",
     "service": "swf-sa-east-1",
+    "service_name": "Amazon Simple Workflow Service",
+    "short_name": "SWF"
+  },
+  {
+    "event_type_code": "AWS_SWF_OPERATIONAL_ISSUE",
+    "launch_date": 1796860800,
+    "locale": [
+      "SA"
+    ],
+    "region_id": "sa-west-1",
+    "region_name": "Chile",
+    "service": "swf-sa-west-1",
     "service_name": "Amazon Simple Workflow Service",
     "short_name": "SWF"
   },
@@ -62498,6 +62994,17 @@
   },
   {
     "event_type_code": "AWS_TRANSIT_GATEWAY_OPERATIONAL_ISSUE",
+    "launch_date": 1796860800,
+    "locale": [
+      "SA"
+    ],
+    "region_id": "sa-west-1",
+    "region_name": "Chile",
+    "service": "transitgateway-sa-west-1",
+    "service_name": "AWS Transit Gateway"
+  },
+  {
+    "event_type_code": "AWS_TRANSIT_GATEWAY_OPERATIONAL_ISSUE",
     "launch_date": 1546905600,
     "locale": [
       "NA"
@@ -63734,6 +64241,17 @@
   },
   {
     "event_type_code": "AWS_VMIMPORTEXPORT_OPERATIONAL_ISSUE",
+    "launch_date": 1796860800,
+    "locale": [
+      "SA"
+    ],
+    "region_id": "sa-west-1",
+    "region_name": "Chile",
+    "service": "vmimportexport-sa-west-1",
+    "service_name": "VM Import/Export"
+  },
+  {
+    "event_type_code": "AWS_VMIMPORTEXPORT_OPERATIONAL_ISSUE",
     "launch_date": 1675123200,
     "locale": [
       "NA"
@@ -64892,6 +65410,17 @@
   },
   {
     "event_type_code": "AWS_VPN_OPERATIONAL_ISSUE",
+    "launch_date": 1796860800,
+    "locale": [
+      "SA"
+    ],
+    "region_id": "sa-west-1",
+    "region_name": "Chile",
+    "service": "vpnvpc-sa-west-1",
+    "service_name": "AWS Site-to-Site VPN"
+  },
+  {
+    "event_type_code": "AWS_VPN_OPERATIONAL_ISSUE",
     "launch_date": 1599091200,
     "locale": [
       "NA"
@@ -65977,6 +66506,17 @@
     "region_id": "sa-east-1",
     "region_name": "Sao Paulo",
     "service": "xray-sa-east-1",
+    "service_name": "AWS X-Ray"
+  },
+  {
+    "event_type_code": "AWS_XRAY_OPERATIONAL_ISSUE",
+    "launch_date": 1796860800,
+    "locale": [
+      "SA"
+    ],
+    "region_id": "sa-west-1",
+    "region_name": "Chile",
+    "service": "xray-sa-west-1",
     "service_name": "AWS X-Ray"
   },
   {
