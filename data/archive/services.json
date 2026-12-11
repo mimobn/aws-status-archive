@@ -4594,6 +4594,32 @@
     "service_name": "Amazon Managed Service for Prometheus"
   },
   {
+    "event_type_code": "AWS_ARTIFACT_OPERATIONAL_ISSUE",
+    "launch_date": 1554076800,
+    "locale": [
+      "AF",
+      "AP",
+      "EU",
+      "ME",
+      "NA",
+      "SA"
+    ],
+    "region_name": null,
+    "service": "artifact",
+    "service_name": "AWS Artifact"
+  },
+  {
+    "event_type_code": "AWS_ARTIFACT_OPERATIONAL_ISSUE",
+    "launch_date": 1554076800,
+    "locale": [
+      "NA"
+    ],
+    "region_id": "us-east-1",
+    "region_name": "N. Virginia",
+    "service": "artifact-us-east-1",
+    "service_name": "AWS Artifact"
+  },
+  {
     "event_type_code": "AWS_ASSURANCE_OPERATIONAL_ISSUE",
     "launch_date": 1796083200,
     "locale": [
@@ -7623,6 +7649,17 @@
     "region_id": "sa-east-1",
     "region_name": "Sao Paulo",
     "service": "backup-sa-east-1",
+    "service_name": "AWS Backup"
+  },
+  {
+    "event_type_code": "AWS_BACKUP_OPERATIONAL_ISSUE",
+    "launch_date": 1796860800,
+    "locale": [
+      "SA"
+    ],
+    "region_id": "sa-west-1",
+    "region_name": "Chile",
+    "service": "backup-sa-west-1",
     "service_name": "AWS Backup"
   },
   {
@@ -12795,6 +12832,17 @@
   },
   {
     "event_type_code": "AWS_CLOUDWATCHSYNTHETICS_OPERATIONAL_ISSUE",
+    "launch_date": 1796860800,
+    "locale": [
+      "SA"
+    ],
+    "region_id": "sa-west-1",
+    "region_name": "Chile",
+    "service": "cloudwatchsynthetics-sa-west-1",
+    "service_name": "Amazon CloudWatch Synthetics"
+  },
+  {
+    "event_type_code": "AWS_CLOUDWATCHSYNTHETICS_OPERATIONAL_ISSUE",
     "launch_date": 1664409600,
     "locale": [
       "NA"
@@ -14012,6 +14060,17 @@
     "region_id": "sa-east-1",
     "region_name": "Sao Paulo",
     "service": "codedeploy-sa-east-1",
+    "service_name": "AWS CodeDeploy"
+  },
+  {
+    "event_type_code": "AWS_CODEDEPLOY_OPERATIONAL_ISSUE",
+    "launch_date": 1796860800,
+    "locale": [
+      "SA"
+    ],
+    "region_id": "sa-west-1",
+    "region_name": "Chile",
+    "service": "codedeploy-sa-west-1",
     "service_name": "AWS CodeDeploy"
   },
   {
@@ -19967,6 +20026,17 @@
   },
   {
     "event_type_code": "AWS_DLM_OPERATIONAL_ISSUE",
+    "launch_date": 1796860800,
+    "locale": [
+      "SA"
+    ],
+    "region_id": "sa-west-1",
+    "region_name": "Chile",
+    "service": "dlm-sa-west-1",
+    "service_name": "Amazon Data Lifecycle Manager"
+  },
+  {
+    "event_type_code": "AWS_DLM_OPERATIONAL_ISSUE",
     "launch_date": 1533168000,
     "locale": [
       "NA"
@@ -21177,6 +21247,17 @@
     "region_id": "sa-east-1",
     "region_name": "Sao Paulo",
     "service": "drs-sa-east-1",
+    "service_name": "AWS Elastic Disaster Recovery"
+  },
+  {
+    "event_type_code": "AWS_DRS_OPERATIONAL_ISSUE",
+    "launch_date": 1796860800,
+    "locale": [
+      "SA"
+    ],
+    "region_id": "sa-west-1",
+    "region_name": "Chile",
+    "service": "drs-sa-west-1",
     "service_name": "AWS Elastic Disaster Recovery"
   },
   {
@@ -22664,6 +22745,17 @@
     "region_id": "sa-east-1",
     "region_name": "Sao Paulo",
     "service": "ec2serialconsole-sa-east-1",
+    "service_name": "EC2 Serial Console"
+  },
+  {
+    "event_type_code": "AWS_EC2_SERIAL_CONSOLE_OPERATIONAL_ISSUE",
+    "launch_date": 1796860800,
+    "locale": [
+      "SA"
+    ],
+    "region_id": "sa-west-1",
+    "region_name": "Chile",
+    "service": "ec2serialconsole-sa-west-1",
     "service_name": "EC2 Serial Console"
   },
   {
@@ -25543,6 +25635,17 @@
     "region_id": "sa-east-1",
     "region_name": "Sao Paulo",
     "service": "elasticfilesystem-sa-east-1",
+    "service_name": "Amazon Elastic File System"
+  },
+  {
+    "event_type_code": "AWS_ELASTICFILESYSTEM_OPERATIONAL_ISSUE",
+    "launch_date": 1796860800,
+    "locale": [
+      "SA"
+    ],
+    "region_id": "sa-west-1",
+    "region_name": "Chile",
+    "service": "elasticfilesystem-sa-west-1",
     "service_name": "Amazon Elastic File System"
   },
   {
@@ -35433,6 +35536,17 @@
   },
   {
     "event_type_code": "AWS_INTERNETCONNECTIVITY_OPERATIONAL_ISSUE",
+    "launch_date": 1796860800,
+    "locale": [
+      "SA"
+    ],
+    "region_id": "sa-west-1",
+    "region_name": "Chile",
+    "service": "internetconnectivity-sa-west-1",
+    "service_name": "AWS Internet Connectivity"
+  },
+  {
+    "event_type_code": "AWS_INTERNETCONNECTIVITY_OPERATIONAL_ISSUE",
     "launch_date": 1450310400,
     "locale": [
       "NA"
@@ -41552,6 +41666,17 @@
   },
   {
     "event_type_code": "AWS_EC2_INSTANCE_CONNECT_OPERATIONAL_ISSUE",
+    "launch_date": 1796860800,
+    "locale": [
+      "SA"
+    ],
+    "region_id": "sa-west-1",
+    "region_name": "Chile",
+    "service": "managedssh-sa-west-1",
+    "service_name": "Amazon EC2 Instance Connect"
+  },
+  {
+    "event_type_code": "AWS_EC2_INSTANCE_CONNECT_OPERATIONAL_ISSUE",
     "launch_date": 1692921600,
     "locale": [
       "NA"
@@ -43748,6 +43873,17 @@
     "region_id": "sa-east-1",
     "region_name": "Sao Paulo",
     "service": "natgateway-sa-east-1",
+    "service_name": "AWS NAT Gateway"
+  },
+  {
+    "event_type_code": "AWS_NATGATEWAY_OPERATIONAL_ISSUE",
+    "launch_date": 1796860800,
+    "locale": [
+      "SA"
+    ],
+    "region_id": "sa-west-1",
+    "region_name": "Chile",
+    "service": "natgateway-sa-west-1",
     "service_name": "AWS NAT Gateway"
   },
   {
@@ -47361,6 +47497,17 @@
   },
   {
     "event_type_code": "AWS_VPCE_PRIVATELINK_OPERATIONAL_ISSUE",
+    "launch_date": 1796860800,
+    "locale": [
+      "SA"
+    ],
+    "region_id": "sa-west-1",
+    "region_name": "Chile",
+    "service": "privatelink-sa-west-1",
+    "service_name": "AWS VPCE PrivateLink"
+  },
+  {
+    "event_type_code": "AWS_VPCE_PRIVATELINK_OPERATIONAL_ISSUE",
     "launch_date": 1534982400,
     "locale": [
       "NA"
@@ -50232,6 +50379,17 @@
   },
   {
     "event_type_code": "AWS_RESOURCEEXPLORER_OPERATIONAL_ISSUE",
+    "launch_date": 1796860800,
+    "locale": [
+      "SA"
+    ],
+    "region_id": "sa-west-1",
+    "region_name": "Chile",
+    "service": "resourceexplorer-sa-west-1",
+    "service_name": "AWS Resource Explorer"
+  },
+  {
+    "event_type_code": "AWS_RESOURCEEXPLORER_OPERATIONAL_ISSUE",
     "launch_date": 1668643200,
     "locale": [
       "NA"
@@ -50624,6 +50782,17 @@
     "region_id": "sa-east-1",
     "region_name": "Sao Paulo",
     "service": "resourcegroups-sa-east-1",
+    "service_name": "AWS Resource Groups"
+  },
+  {
+    "event_type_code": "AWS_RESOURCE_GROUPS_OPERATIONAL_ISSUE",
+    "launch_date": 1796860800,
+    "locale": [
+      "SA"
+    ],
+    "region_id": "sa-west-1",
+    "region_name": "Chile",
+    "service": "resourcegroups-sa-west-1",
     "service_name": "AWS Resource Groups"
   },
   {
@@ -51049,6 +51218,18 @@
     "region_id": "sa-east-1",
     "region_name": "Sao Paulo",
     "service": "resourcegroupstaggingapi-sa-east-1",
+    "service_name": "AWS Resource Groups Tagging API",
+    "short_name": "Resource Tagging"
+  },
+  {
+    "event_type_code": "AWS_TAG_OPERATIONAL_ISSUE",
+    "launch_date": 1796860800,
+    "locale": [
+      "SA"
+    ],
+    "region_id": "sa-west-1",
+    "region_name": "Chile",
+    "service": "resourcegroupstaggingapi-sa-west-1",
     "service_name": "AWS Resource Groups Tagging API",
     "short_name": "Resource Tagging"
   },
@@ -54153,6 +54334,17 @@
     "region_id": "sa-east-1",
     "region_name": "Sao Paulo",
     "service": "scheduler-sa-east-1",
+    "service_name": "Amazon EventBridge Scheduler"
+  },
+  {
+    "event_type_code": "AWS_EVENTS_SCHEDULER_OPERATIONAL_ISSUE",
+    "launch_date": 1796860800,
+    "locale": [
+      "SA"
+    ],
+    "region_id": "sa-west-1",
+    "region_name": "Chile",
+    "service": "scheduler-sa-west-1",
     "service_name": "Amazon EventBridge Scheduler"
   },
   {
@@ -59983,6 +60175,17 @@
   },
   {
     "event_type_code": "AWS_STORAGEGATEWAY_OPERATIONAL_ISSUE",
+    "launch_date": 1796860800,
+    "locale": [
+      "SA"
+    ],
+    "region_id": "sa-west-1",
+    "region_name": "Chile",
+    "service": "storagegateway-sa-west-1",
+    "service_name": "AWS Storage Gateway"
+  },
+  {
+    "event_type_code": "AWS_STORAGEGATEWAY_OPERATIONAL_ISSUE",
     "launch_date": 1208044800,
     "locale": [
       "NA"
@@ -60404,6 +60607,18 @@
     "region_id": "sa-east-1",
     "region_name": "Sao Paulo",
     "service": "sts-sa-east-1",
+    "service_name": "AWS Security Token Service",
+    "short_name": "STS"
+  },
+  {
+    "event_type_code": "AWS_STS_OPERATIONAL_ISSUE",
+    "launch_date": 1796860800,
+    "locale": [
+      "SA"
+    ],
+    "region_id": "sa-west-1",
+    "region_name": "Chile",
+    "service": "sts-sa-west-1",
     "service_name": "AWS Security Token Service",
     "short_name": "STS"
   },
@@ -64673,6 +64888,18 @@
     "region_id": "sa-east-1",
     "region_name": "Sao Paulo",
     "service": "vpc-sa-east-1",
+    "service_name": "Amazon Virtual Private Cloud",
+    "short_name": "VPC"
+  },
+  {
+    "event_type_code": "AWS_VPC_OPERATIONAL_ISSUE",
+    "launch_date": 1796860800,
+    "locale": [
+      "SA"
+    ],
+    "region_id": "sa-west-1",
+    "region_name": "Chile",
+    "service": "vpc-sa-west-1",
     "service_name": "Amazon Virtual Private Cloud",
     "short_name": "VPC"
   },
