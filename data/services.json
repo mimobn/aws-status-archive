@@ -9870,17 +9870,6 @@
     "service_name": "AWS Artifact"
   },
   {
-    "event_type_code": "AWS_ARTIFACT_OPERATIONAL_ISSUE",
-    "launch_date": 1554076800,
-    "locale": [
-      "NA"
-    ],
-    "region_id": "us-east-1",
-    "region_name": "N. Virginia",
-    "service": "artifact-us-east-1",
-    "service_name": "AWS Artifact"
-  },
-  {
     "event_type_code": "AWS_ATHENA_OPERATIONAL_ISSUE",
     "launch_date": 1768003200,
     "locale": [
