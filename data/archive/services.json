@@ -45469,6 +45469,17 @@
   },
   {
     "event_type_code": "AWS_PAYMENTCRYPTOGRAPHY_OPERATIONAL_ISSUE",
+    "launch_date": 1797379200,
+    "locale": [
+      "AP"
+    ],
+    "region_id": "ap-southeast-6",
+    "region_name": "New Zealand",
+    "service": "paymentcryptography-ap-southeast-6",
+    "service_name": "AWS Payment Cryptography"
+  },
+  {
+    "event_type_code": "AWS_PAYMENTCRYPTOGRAPHY_OPERATIONAL_ISSUE",
     "launch_date": 1759968000,
     "locale": [
       "NA"
