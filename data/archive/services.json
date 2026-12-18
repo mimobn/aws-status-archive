@@ -974,6 +974,30 @@
   },
   {
     "event_type_code": "AWS_AIRFLOW_OPERATIONAL_ISSUE",
+    "launch_date": 1797465600,
+    "locale": [
+      "GC"
+    ],
+    "region_id": "us-gov-east-1",
+    "region_name": "US-East",
+    "service": "airflow-us-gov-east-1",
+    "service_name": "Amazon Managed Workflows for Apache Airflow",
+    "short_name": "AWS Airflow"
+  },
+  {
+    "event_type_code": "AWS_AIRFLOW_OPERATIONAL_ISSUE",
+    "launch_date": 1797465600,
+    "locale": [
+      "GC"
+    ],
+    "region_id": "us-gov-west-1",
+    "region_name": "US-West",
+    "service": "airflow-us-gov-west-1",
+    "service_name": "Amazon Managed Workflows for Apache Airflow",
+    "short_name": "AWS Airflow"
+  },
+  {
+    "event_type_code": "AWS_AIRFLOW_OPERATIONAL_ISSUE",
     "launch_date": 1715817600,
     "locale": [
       "NA"
