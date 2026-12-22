@@ -35337,6 +35337,17 @@
   },
   {
     "event_type_code": "AWS_IAMIDENTITYCENTER_OPERATIONAL_ISSUE",
+    "launch_date": 1765843200,
+    "locale": [
+      "SA"
+    ],
+    "region_id": "sa-west-1",
+    "region_name": "Chile",
+    "service": "iamidentitycenter-sa-west-1",
+    "service_name": "AWS IAM Identity Center"
+  },
+  {
+    "event_type_code": "AWS_IAMIDENTITYCENTER_OPERATIONAL_ISSUE",
     "launch_date": 1691625600,
     "locale": [
       "NA"
