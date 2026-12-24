@@ -5483,6 +5483,17 @@
   },
   {
     "event_type_code": "AWS_SECURITYAGENT_OPERATIONAL_ISSUE",
+    "launch_date": 1797984000,
+    "locale": [
+      "AP"
+    ],
+    "region_id": "ap-south-1",
+    "region_name": "Mumbai",
+    "service": "securityagent-ap-south-1",
+    "service_name": "AWS Security Agent"
+  },
+  {
+    "event_type_code": "AWS_SECURITYAGENT_OPERATIONAL_ISSUE",
     "launch_date": 1791158400,
     "locale": [
       "EU"
@@ -5523,6 +5534,17 @@
     "region_id": "eu-central-1",
     "region_name": "Frankfurt",
     "service": "securityagent-eu-central-1",
+    "service_name": "AWS Security Agent"
+  },
+  {
+    "event_type_code": "AWS_SECURITYAGENT_OPERATIONAL_ISSUE",
+    "launch_date": 1797984000,
+    "locale": [
+      "SA"
+    ],
+    "region_id": "sa-east-1",
+    "region_name": "Sao Paulo",
+    "service": "securityagent-sa-east-1",
     "service_name": "AWS Security Agent"
   },
   {
@@ -5578,6 +5600,17 @@
     "region_id": "us-west-2",
     "region_name": "Oregon",
     "service": "securityagent-us-west-2",
+    "service_name": "AWS Security Agent"
+  },
+  {
+    "event_type_code": "AWS_SECURITYAGENT_OPERATIONAL_ISSUE",
+    "launch_date": 1797984000,
+    "locale": [
+      "AP"
+    ],
+    "region_id": "ap-southeast-1",
+    "region_name": "Singapore",
+    "service": "securityagent-ap-southeast-1",
     "service_name": "AWS Security Agent"
   },
   {
@@ -6074,6 +6107,28 @@
   },
   {
     "event_type_code": "AWS_AGENT_REGISTRY_OPERATIONAL_ISSUE",
+    "launch_date": 1797984000,
+    "locale": [
+      "EU"
+    ],
+    "region_id": "eu-north-1",
+    "region_name": "Stockholm",
+    "service": "agent-registry-eu-north-1",
+    "service_name": "AWS Agent Registry"
+  },
+  {
+    "event_type_code": "AWS_AGENT_REGISTRY_OPERATIONAL_ISSUE",
+    "launch_date": 1797984000,
+    "locale": [
+      "AP"
+    ],
+    "region_id": "ap-south-1",
+    "region_name": "Mumbai",
+    "service": "agent-registry-ap-south-1",
+    "service_name": "AWS Agent Registry"
+  },
+  {
+    "event_type_code": "AWS_AGENT_REGISTRY_OPERATIONAL_ISSUE",
     "launch_date": 1792627200,
     "locale": [
       "NA"
@@ -6107,6 +6162,17 @@
   },
   {
     "event_type_code": "AWS_AGENT_REGISTRY_OPERATIONAL_ISSUE",
+    "launch_date": 1797984000,
+    "locale": [
+      "SA"
+    ],
+    "region_id": "sa-east-1",
+    "region_name": "Sao Paulo",
+    "service": "agent-registry-sa-east-1",
+    "service_name": "AWS Agent Registry"
+  },
+  {
+    "event_type_code": "AWS_AGENT_REGISTRY_OPERATIONAL_ISSUE",
     "launch_date": 1788134400,
     "locale": [
       "NA"
@@ -6114,6 +6180,17 @@
     "region_id": "us-east-1",
     "region_name": "N. Virginia",
     "service": "agent-registry-us-east-1",
+    "service_name": "AWS Agent Registry"
+  },
+  {
+    "event_type_code": "AWS_AGENT_REGISTRY_OPERATIONAL_ISSUE",
+    "launch_date": 1797984000,
+    "locale": [
+      "AP"
+    ],
+    "region_id": "ap-northeast-2",
+    "region_name": "Seoul",
+    "service": "agent-registry-ap-northeast-2",
     "service_name": "AWS Agent Registry"
   },
   {
@@ -6147,6 +6224,17 @@
     "region_id": "us-west-2",
     "region_name": "Oregon",
     "service": "agent-registry-us-west-2",
+    "service_name": "AWS Agent Registry"
+  },
+  {
+    "event_type_code": "AWS_AGENT_REGISTRY_OPERATIONAL_ISSUE",
+    "launch_date": 1797984000,
+    "locale": [
+      "AP"
+    ],
+    "region_id": "ap-southeast-1",
+    "region_name": "Singapore",
+    "service": "agent-registry-ap-southeast-1",
     "service_name": "AWS Agent Registry"
   },
   {
