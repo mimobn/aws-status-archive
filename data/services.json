@@ -9969,6 +9969,28 @@
     "service_name": "AWS Artifact"
   },
   {
+    "event_type_code": "AWS_ARTIFACT_OPERATIONAL_ISSUE",
+    "launch_date": 1573084800,
+    "locale": [
+      "GC"
+    ],
+    "region_id": "us-gov-east-1",
+    "region_name": "US-East",
+    "service": "artifact-us-gov-east-1",
+    "service_name": "AWS Artifact"
+  },
+  {
+    "event_type_code": "AWS_ARTIFACT_OPERATIONAL_ISSUE",
+    "launch_date": 1573084800,
+    "locale": [
+      "GC"
+    ],
+    "region_id": "us-gov-west-1",
+    "region_name": "US-West",
+    "service": "artifact-us-gov-west-1",
+    "service_name": "AWS Artifact"
+  },
+  {
     "event_type_code": "AWS_ATHENA_OPERATIONAL_ISSUE",
     "launch_date": 1768003200,
     "locale": [
